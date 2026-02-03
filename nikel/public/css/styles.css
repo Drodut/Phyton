@@ -1,0 +1,41 @@
+#login {
+    background: linear-gradient(120deg, #4c79d3 44.3%, #ffffff 10%) no-repeat fixed; /*cor e ajuste do fundo da tela principal (body)*/
+}
+
+.text-login {
+    color: white; /* COR */
+    font-size: 18px;/* AJUSTE DA FONTE*/
+    font-weight: 575;/* ENGROSSAR O TRAÇO*/
+}
+
+.text-email {
+    color:black;
+    font-size: 18px;
+}
+
+.coins {
+    position: absolute;
+    bottom: 100px;
+}
+
+.button-login {
+    border-radius: 10px;
+    background-color: #4e0070;
+    color: #ffffff; /*COR DA ESCRITA*/
+    width: 50%;
+    margin: 0 25%;
+}
+
+.button-login:hover {/*hover SERVE PARA ADICIONAR UMA FUNCIONALIDADE NESTE CASO MUDAR A COR AO PASSAR O MOUSE */
+    background: #4c79d3;
+    color: #ffffff;
+}
+
+.link-default{
+    color: #4e0070;
+    cursor: pointer; /*PARA MUDAR O CURSOR AO PASSAR POR CIMA*/
+}
+
+.link-default:hover {
+    color: #4c79d3;
+}

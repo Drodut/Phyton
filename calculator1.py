@@ -54,7 +54,7 @@ KV = '''
         # --- Operadores ---
         MDButton:
             style: "filled"
-            md_bg_color: 1, 0.6, 0, 1   # laranja
+            md_bg_color: 1, 0.6, , 3   # laranja
             on_press: app.on_operator_press("+")
             MDButtonText:
                 text: "+"
